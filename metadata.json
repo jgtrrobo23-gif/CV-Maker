@@ -1,0 +1,6 @@
+{
+  "name": "CV maker",
+  "description": "Editorial CV & PDF resume studio with custom templates, local device storage, optional AI writing polish, and email/cloud export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

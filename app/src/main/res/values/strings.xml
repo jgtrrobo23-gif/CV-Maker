@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">CV maker</string>
+    <string name="studio_subtitle">Editorial CV &amp; PDF Studio</string>
+    <string name="action_new_cv">Create New CV</string>
+    <string name="action_preview_pdf">Preview PDF</string>
+    <string name="action_customize">Customize</string>
+    <string name="action_export_pdf">Export &amp; Share</string>
+    <string name="action_save_device_cloud">Save to Phone / Cloud Storage</string>
+    <string name="action_share_email">Send via Email (Gmail / Mail)</string>
+    <string name="action_share_apps">Share via Other Apps</string>
+    <string name="action_polish_ai">Polish with AI</string>
+    <string name="action_draft_summary_ai">Draft Summary with AI</string>
+    <string name="action_save_custom_template">Save as Custom Template</string>
+    <string name="status_saved_on_device">Saved on device</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add_photo">Select profile photo</string>
+    <string name="cd_remove_photo">Remove profile photo</string>
+    <string name="cd_studio_illustration">Editorial stationery desk illustration</string>
+    <string name="cd_pdf_page">Generated CV PDF page preview</string>
+</resources>
